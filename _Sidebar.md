@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # INDICE
 
@@ -9,4 +9,3 @@
 - [Manual de usuario](Manual-de-usuario)
 
 
-<div/>
