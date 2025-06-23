@@ -8,7 +8,6 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td>Modelo</td><td>PowerEdge T550</td></tr>
     <tr><td>Procesadores</td><td>6 núcleos de vCPU</td></tr>
     <tr><td>Sistema Operativo</td><td>Ubuntu Server LTS, Windows Server, VMware, RedHat, etc.</td></tr>
     <tr><td>Aceleradores</td><td>Hasta 2x NVIDIA A40 o 5x NVIDIA T4</td></tr>
