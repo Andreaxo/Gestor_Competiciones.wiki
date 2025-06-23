@@ -7,6 +7,7 @@
   - [Informe de requerimientos](informe-requerimientos)
   - [Informe de analisis](informe-analisis)
   - [Informe de diseño](informe-diseño)
+- [Diagramas](Diagramas)
 - [Muckups del proyecto](Muckups-del-proyecto)
   - [Lobby de competiciones](Lobby-de-competiciones)
   - [CRUD habilidades](CRUD-habilidades)
