@@ -8,4 +8,4 @@ _## Andres Felipe Restrepo Hurtado_
 
 _## Jose Alejandro Altuve_
 
-_## Andres Felipe Restrepo _
+_## Andres Felipe Restrepo_
