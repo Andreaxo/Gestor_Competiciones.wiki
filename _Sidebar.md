@@ -20,6 +20,7 @@
   - [CRUD documentos](CRUD-documentos)
   - [CRUD expertos](CRUD-expertos)
   - [CRUD formularios](CRUD-formularios)
+- [Diseño de base de datos](base-de-datos)
 - [Técnica de recolección: Entrevista](Entrevista)
 - [Manuales y requerimientos]()
   - [Requerimientos del sistema](requerimientos)
