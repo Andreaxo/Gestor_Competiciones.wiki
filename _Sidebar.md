@@ -11,6 +11,7 @@
 - [StakeHolders](Stakeholders)
 - [Requerimientos](requerimientos-tabla)
 - [Mapa y ficha de procesos](procesos)
+- [Metodologia tradicional](metodologia)
 - [Muckups del proyecto](Muckups-del-proyecto)
   - [Lobby de competiciones](Lobby-de-competiciones)
   - [CRUD habilidades](CRUD-habilidades)
