@@ -1,5 +1,5 @@
 
-# Indice
+# INDICE
 
 - [Inicio](home)
 - [Muckups del proyecto](Muckups-del-proyecto)
