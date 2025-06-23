@@ -10,14 +10,14 @@
 
 ### Aspirantes al titulo de Analistas y desarrolladores de software:
 
-María Andrea Alzate Guevara. 
-Andrés Felipe Restrepo Hurtado. 
-José Alejandro Altuve Muñoz. 
+* María Andrea Alzate Guevara. 
+* Andrés Felipe Restrepo Hurtado. 
+* José Alejandro Altuve Muñoz. 
 
 ### Instructores:  
-Yuely Adriana Arce. 
-Johan Sebastian Duque
-Diego Marín.
+* Yuely Adriana Arce. 
+* Johan Sebastian Duque
+* Diego Marín.
 
 ### Sena (CDITI) Santa Isabel Dosquebradas
 
