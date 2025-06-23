@@ -4,7 +4,7 @@
 
 - [Inicio](home)
 - [Informes y documentacion]()
-  - [Informe de requerimientos](Justificacion)
+  - [Justificacion](Justificacion)
   - [Objetivos](Objetivos)
   - [Alcance](Alcance)
 - [Diagramas](Diagramas)
