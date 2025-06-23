@@ -3,7 +3,7 @@
 # INDICE
 
 - [Inicio](home)
-- [Diagramas de proyecto](diagramas)
+- [Diagramas del proyecto](diagramas)
 - [Muckups del proyecto](Muckups-del-proyecto)
   - [Lobby de competiciones](Lobby-de-competiciones)
   - [CRUD habilidades](CRUD-habilidades)
