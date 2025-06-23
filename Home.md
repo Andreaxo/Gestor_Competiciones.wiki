@@ -5,8 +5,8 @@
 
 ***
 
-TALENTO RISARALDA
-Sistema de Gestión y Documentación para Estrategias de Competencias
+# TALENTO RISARALDA
+## Sistema de Gestión y Documentación para Estrategias de Competencias
 
 ### Aspirantes al titulo de Analistas y desarrolladores de softare:
 
