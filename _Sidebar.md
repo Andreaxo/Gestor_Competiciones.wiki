@@ -9,6 +9,7 @@
   - [Alcance](Alcance)
 - [Diagramas](Diagramas)
 - [StakeHolders](Stakeholders)
+- [Requerimientos](requerimientos)
 - [Mapa y ficha de procesos](procesos)
 - [Muckups del proyecto](Muckups-del-proyecto)
   - [Lobby de competiciones](Lobby-de-competiciones)
