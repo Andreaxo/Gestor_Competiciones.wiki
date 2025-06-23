@@ -2,6 +2,7 @@
 
  <img src="https://github.com/user-attachments/assets/54fd9080-f81d-4bba-93b4-0fc059ab3083" alt="Voida Logo" width="100">
 
+
 TALENTO RISARALDA
 Sistema de Gestión y Documentación para Estrategias de Competencias
 
