@@ -1,3 +1,5 @@
+## SUPERADMIN
+
 <table>
   <thead>
     <tr>
@@ -12,6 +14,8 @@
     <tr><td>APRENDIZ</td><td>Aprendiz SENA.</td></tr>
   </tbody>
 </table>
+
+## EXPERTO
 
 <table>
   <thead>
@@ -53,6 +57,8 @@
   </tbody>
 </table>
 
+## COMPETIDOR
+
 <table>
   <thead>
     <tr>
@@ -93,6 +99,7 @@
   </tbody>
 </table>
 
+## NO FUNCIONALES
 
 <table>
   <thead>
