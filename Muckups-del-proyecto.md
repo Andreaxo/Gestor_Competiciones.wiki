@@ -3,8 +3,6 @@
 ![Competiciones](https://github.com/user-attachments/assets/806163a2-0834-4dcb-aaa3-7c6bcc4bf6fb)
 
 
-***
-
 <h1 align="center">Lobby competiciones <h1/>
 
 ![lobby](https://github.com/user-attachments/assets/20da40ae-7594-47d9-ba95-2db2ee4d1d19)
