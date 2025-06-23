@@ -17,5 +17,7 @@
 - [Requerimientos del sistema](requerimientos)
 - [Manual de instalacion](Manual-de-instalacion)
 - [Manual de usuario](Manual-de-usuario)
+- [Manual de buenas practicas](Manual-de-practicas)
+
 
 
