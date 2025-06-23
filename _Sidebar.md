@@ -3,10 +3,10 @@
 # INDICE
 
 - [Inicio](home)
-- [Informes]()
-  - [Informe de requerimientos](informe-requerimientos)
-  - [Informe de analisis](informe-analisis)
-  - [Informe de diseño](informe-diseño)
+- [Informes y documentacion]()
+  - [Informe de requerimientos](Justificacion)
+  - [Objetivos](Objetivos)
+  - [Alcance](Alcance)
 - [Diagramas](Diagramas)
 - [Muckups del proyecto](Muckups-del-proyecto)
   - [Lobby de competiciones](Lobby-de-competiciones)
