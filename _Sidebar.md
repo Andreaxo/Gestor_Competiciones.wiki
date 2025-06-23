@@ -8,6 +8,8 @@
   - [Objetivos](Objetivos)
   - [Alcance](Alcance)
 - [Diagramas](Diagramas)
+- [StakeHolders](Stakeholders)
+- [Mapa y ficha de procesos](procesos)
 - [Muckups del proyecto](Muckups-del-proyecto)
   - [Lobby de competiciones](Lobby-de-competiciones)
   - [CRUD habilidades](CRUD-habilidades)
