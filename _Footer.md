@@ -1,11 +1,11 @@
 ## Proyecto creado para El Centro de Diseño e Innovación Tecnológica Industrial del SENA
 
-**## Dosquebradas - Risaralda**
+**##Dosquebradas - Risaralda**
 
-**5**2025
+_2025_
 
-_## Andres Felipe Restrepo Hurtado_
+_##Andres Felipe Restrepo Hurtado_
 
-_## Jose Alejandro Altuve_
+_##Jose Alejandro Altuve_
 
-_## Andres Felipe Restrepo_
+_##Andres Felipe Restrepo_
