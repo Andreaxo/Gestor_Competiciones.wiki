@@ -4,8 +4,8 @@
 
 ## **2025**
 
-## _Andres Felipe Restrepo Hurtado_
+###  _Andres Felipe Restrepo Hurtado_
 
-## _Jose Alejandro Altuve_
+### _Jose Alejandro Altuve_
 
-## _Andres Felipe Restrepo_
+### _Andres Felipe Restrepo_
