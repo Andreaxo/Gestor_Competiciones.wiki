@@ -15,7 +15,7 @@
 ***
 
 
-Diagrama de distribución
+## Diagrama de distribución
 
 ![Diagrama de distribución](https://github.com/user-attachments/assets/184764c5-9926-4d99-bc65-c6bdf47a7004)
 
