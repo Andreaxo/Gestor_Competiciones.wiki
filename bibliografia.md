@@ -1,7 +1,7 @@
 <div align="center">
 
 
-_##BIBLIOGRAFÍA_
+##_BIBLIOGRAFÍA_
 
 _Sommerville, I. (2005). Requerimientos del software. Ingeniería del software, 7a ed., PEARSON EDUCACIÓN, Madrid, SPA, 109-110._
 
