@@ -13,7 +13,7 @@ Windows 7 o superior
 macOS 10.13 o superior
 Linux (distribuciones compatibles: Ubuntu 20.04+)
 
--	  Navegador web actualizado:
+## Navegador web actualizado:
 Google Chrome (versión 100 o superior)
 Mozilla Firefox (versión 90 o superior)
 Microsoft Edge (versión 100 o superior)
