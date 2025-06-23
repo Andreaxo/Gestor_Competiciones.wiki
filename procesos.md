@@ -1,4 +1,4 @@
-<div aling="center">
+<div align="center">
 
 ![aaa](https://github.com/user-attachments/assets/4f0f4f65-099e-44c7-9884-f62f5a06a4d1)
 ![aaaa](https://github.com/user-attachments/assets/ff82f0fa-d10a-4288-b4a8-ed950af63127)
