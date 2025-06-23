@@ -19,12 +19,12 @@
 * Johan Sebastian Duque
 * Diego Marín.
 
-### Sena (CDITI) Santa Isabel Dosquebradas
+### Sena (CDITI) Santa Isabel - Dosquebradas
 
 
 ### Análisis y desarrollo de software.  
 ### Ficha 2826772
-### 2024. 
+### 2025. 
 
 
 ***
