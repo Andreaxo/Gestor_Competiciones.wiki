@@ -25,6 +25,8 @@
   - [Manual de usuario](Manual-de-usuario)
   - [Manual de buenas practicas](Manual-de-practicas)
   - [Manual de identidad sena ](https://www.sena.edu.co/es-co/Documents/MANUAL_IDENTIDAD_VISUAL_SENA_2024.pdf)
+- [Conclusiones](conclusiones)
+- [Bibliografia](bibliografia)
 
 
 
