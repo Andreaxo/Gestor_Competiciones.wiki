@@ -8,7 +8,7 @@
 # TALENTO RISARALDA
 ## Sistema de Gestión y Documentación para Estrategias de Competencias
 
-### Aspirantes al titulo de Analistas y desarrolladores de softare:
+### Aspirantes al titulo de Analistas y desarrolladores de software:
 
 María Andrea Alzate Guevara. 
 Andrés Felipe Restrepo Hurtado. 
