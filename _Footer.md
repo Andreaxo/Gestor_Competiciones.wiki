@@ -13,7 +13,7 @@
 
 <a> version del software 1.19 <a/>
 
-<img src="https://github.com/user-attachments/assets/7b7ca515-accc-4194-a2ed-25c3a36789c5" alt="Voida Logo" width="100">
+<img src="https://github.com/user-attachments/assets/54fd9080-f81d-4bba-93b4-0fc059ab3083" alt="Voida Logo" width="100">
 
 
 <div/>
