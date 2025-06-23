@@ -15,6 +15,7 @@
   - [CRUD documentos](CRUD-documentos)
   - [CRUD expertos](CRUD-expertos)
   - [CRUD formularios](CRUD-formularios)
+- [Técnica de recolección: Entrevista](Entrevista)
 - [Manuales y requerimientos]()
   - [Requerimientos del sistema](requerimientos)
   - [Manual de instalacion](Manual-de-instalacion)
