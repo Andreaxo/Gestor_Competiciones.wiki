@@ -19,9 +19,7 @@
 
 ![aprendiz](https://github.com/user-attachments/assets/8a6eeacb-a575-4a93-887b-a666c15e3abc)
 
-## Diagrama de aplicacion
-
-es Distribuidas
+## Diagrama de aplicaciones Distribuidas
 
 ![Aplicaciones Distribuidas](https://github.com/user-attachments/assets/ddaf1263-f70b-42f2-b654-1235d8b0dbba)
 
