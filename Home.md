@@ -1,6 +1,9 @@
 <div align="center">
 
-***
-Welcome to the Gestor_Competiciones wiki!
+Sistema de gestion de competiciones Talento Risaralda
+
+En la actualidad, la gestión de competiciones dentro del SENA se desenvuelve a través del trabajo único de los instructores sin una herramienta de apoyo específica, donde por consecuencia deben acudir a herramientas de terceros para completar su labor, con mayor riesgo de error a comparación de tener una herramienta propia. Este informe proporcionará un contexto e información necesaria para la realización de un software de gestión de competencias, desplegando un mapa de procesos, así como la estructuración de los roles, requerimientos funcionales y no funcionales del aplicativo. 
+
+Esta documentación está dirigida a todos los Stackeholders del proyecto: desde el Product Owner (PO) y desarrolladores de este.     Esta servirá como base para todas las fases del proceso, el aseguramiento de que todos los parámetros del PO sean cumplidos, así como una guía para los desarrolladores. 
 
 <div/>
