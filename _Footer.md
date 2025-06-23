@@ -2,7 +2,7 @@
 
 **## Dosquebradas - Risaralda**
 
-**## 2025**
+** 2025**
 
 _## Andres Felipe Restrepo Hurtado_
 
