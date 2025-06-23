@@ -1,3 +1,4 @@
+<div align="center">
 
 # INDICE
 
@@ -6,3 +7,6 @@
 - [Requerimientos del sistema](requerimientos)
 - [Manual de instalacion](Manual-de-instalacion)
 - [Manual de usuario](Manual-de-usuario)
+
+
+<div/>
