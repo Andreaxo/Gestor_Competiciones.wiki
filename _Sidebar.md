@@ -13,6 +13,7 @@
 - [Mapa y ficha de procesos](procesos)
 - [Metodologia tradicional](metodologia)
 - [Muckups del proyecto]()
+  - [Landing page](Landing)
   - [Lobby de competiciones](Lobby-de-competiciones)
   - [CRUD habilidades](CRUD-habilidades)
   - [CRUD aspirantes](CRUD-aspirantes)
