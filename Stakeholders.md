@@ -40,7 +40,7 @@
       <td>SENA - CDITI Regional Risaralda</td>
       <td>Transversal 7 Calle 26, Barrio Santa Isabel, Dos Quebradas</td>
       <td>Interesado</td>
-      <td>wramirez@sena.edu.co</td>
+      <td>osgarcia@sena.edu.co</td>
     </tr>
     <tr>
       <td>Instructores y expertos</td>
