@@ -1,4 +1,4 @@
-
+<div align="center">
 ***
 
 <h1 align="center"> Landing page <h1/>
@@ -15,3 +15,4 @@
 
 
 ***
+<div>
