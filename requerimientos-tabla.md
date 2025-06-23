@@ -1,4 +1,4 @@
-## SUPERADMIN
+## ROLES
 
 <table>
   <thead>
@@ -15,7 +15,7 @@
   </tbody>
 </table>
 
-## EXPERTO
+## SUPERADMIN
 
 <table>
   <thead>
@@ -57,7 +57,7 @@
   </tbody>
 </table>
 
-## COMPETIDOR
+## EXPERTO
 
 <table>
   <thead>
@@ -99,7 +99,7 @@
   </tbody>
 </table>
 
-## NO FUNCIONALES
+## COMPETIDOR
 
 <table>
   <thead>
@@ -123,6 +123,7 @@
   </tbody>
 </table>
 
+## NO FUNCIONALES
 
 <table>
   <thead>
