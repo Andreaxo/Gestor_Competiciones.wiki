@@ -1,8 +1,8 @@
-OBJETIVO GENERAL
+## OBJETIVO GENERAL
 
 Desarrollar un software con React.js y Node.js para la gestión de competiciones en la regional SENA RISARALDA
 
-Objetivos Específicos:
+### Objetivos Específicos:
 1.	Estructurar y definir los requerimientos funcionales y no funcionales
 2.	Crear los diagramas UML de Casos de Uso, Clases y Actividades
 3.	Diseñar el prototipo del sistema a través de mockups
