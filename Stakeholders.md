@@ -24,7 +24,15 @@
       <td>SENA - CDITI Regional Risaralda</td>
       <td>Transversal 7 Calle 26, Barrio Santa Isabel, Dos Quebradas</td>
       <td>Asesor / Usuario final</td>
-      <td>yuelyadriana@gmail.com<br>Cel: +57 317 4789956</td>
+      <td>yuelyadriana@gmail.com</td>
+    </tr>
+    <tr>
+      <td>Jhoan Sebastian Duque</td>
+      <td>Instructor área de software CDITI</td>
+      <td>SENA - CDITI Regional Risaralda</td>
+      <td>Transversal 7 Calle 26, Barrio Santa Isabel, Dos Quebradas</td>
+      <td>Asesor</td>
+      <td>jsebastiandq@gmail.com</td>
     </tr>
     <tr>
       <td>Aprendices</td>
