@@ -13,7 +13,7 @@
 - [Requerimientos](requerimientos-tabla)
 - [Mapa y ficha de procesos](procesos)
 - [Metodologia tradicional](metodologia)
-- [Muckups del proyecto]()
+- [Mockups del proyecto]()
   - [Landing page](Landing)
   - [Lobby de competiciones](Lobby-de-competiciones)
   - [CRUD habilidades](CRUD-habilidades)
