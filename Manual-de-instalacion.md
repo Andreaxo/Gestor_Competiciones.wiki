@@ -1,6 +1,7 @@
-# Manual Técnico - Instalación del Gestor de Competiciones (Windows - Sin ORM)
 
-## 3.1 Requisitos Previos
+# 1. Manual Técnico - Instalación del Gestor de Competiciones (Windows - Sin ORM)
+
+## 1.1 Requisitos Previos
 
 Asegúrate de tener instalados los siguientes programas:
 
@@ -12,7 +13,7 @@ Asegúrate de tener instalados los siguientes programas:
 
 ---
 
-## 3.2 Clonar el Repositorio
+## 1.2 Clonar el Repositorio
 
 ```bash
 git clone https://github.com/tu-usuario/gestor-competencias.git
