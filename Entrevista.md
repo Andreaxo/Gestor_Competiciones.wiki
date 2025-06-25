@@ -1,6 +1,11 @@
 Tipo de entrevista elegida: 
 El tipo de entrevista elegida fue la de entrevista estructurada. La entrevista estructurada fue preferida para realizarla con el Instructor Yosip Van León, ya que, al tener un contexto previo de las necesidades de la clienta, se podían formular ciertas inquietudes por anticipación en conjunto de otros participantes. A través de esta entrevista se expresaron distintas preguntas, en las que se podían obtener respuestas necesarias, para el desarrollo del análisis de las necesidades del cliente, y así mismo para extraer diversos requerimientos para el planteamiento del software.
 
+## Enlace a los audios de la entrevista realizada 
+
+- [Entrevista primera parte](https://drive.google.com/file/d/1flARUQU2XXYlugjLatXejWwfpP4_3AeN/view)
+- [Entrevista segunda parte](https://drive.google.com/file/d/1g4EqlLPpKJKf2VchBevvvuVsm9tZ-Ls0/view?usp=sharing)
+
 Preguntas formuladas para el Instructor Yosip Van León:
 Preguntas:
 1. ¿Cuál es el propósito principal del sistema?
